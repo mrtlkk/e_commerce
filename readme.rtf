@@ -1,0 +1,83 @@
+{\rtf1\ansi\ansicpg1254\cocoartf2513
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fnil\fcharset0 AppleColorEmoji;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww10800\viewh8400\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 # 
+\f1 \uc0\u55357 \u56960 
+\f0  E-Commerce Customer Segmentation (Agglomerative Clustering)\
+\
+**Dataset Source:** [UCI Machine Learning Repository - Online Retail Dataset](https://archive.ics.uci.edu/ml/datasets/Online+Retail)\
+\
+---\
+\
+## 
+\f1 \uc0\u55356 \u56826 \u55356 \u56824 
+\f0  English\
+\
+This project focuses on segmenting an e-commerce customer base using behavioral metrics to drive data-driven marketing strategies. The study implements a complete **RFM (Recency, Frequency, Monetary)** pipeline followed by **Agglomerative (Hierarchical) Clustering**.\
+\
+### 
+\f1 \uc0\u55357 \u56522 
+\f0  Analytical Pipeline & Technical Excellence\
+* **Data Integrity (Returns):** Transactions involving returns (InvoiceNo starting with 'C') were handled to ensure accurate Recency and Monetary calculations.\
+* **Outlier Management:** Identified and removed 8 high-value "whale" customers (e.g., IDs 14911.0, 17841.0, 14096.0) that skewed the Euclidean distance calculations, allowing for a more representative model of the general customer base.\
+* **Feature Engineering & Scaling:** RFM metrics were aggregated at the customer level and normalized using `StandardScaler` to provide an unbiased feature space for the Ward Linkage algorithm.\
+* **Model Optimization:** Silhouette Score analysis was conducted, revealing that **k=2** provides the most distinct and statistically significant separation for this specific dataset.\
+\
+\
+\
+### 
+\f1 \uc0\u55357 \u57056 \u65039 
+\f0  Tech Stack\
+* **Python:** Pandas, NumPy\
+* **Scikit-Learn:** AgglomerativeClustering, StandardScaler, Silhouette Score\
+* **Visualization:** Seaborn, Matplotlib\
+\
+### 
+\f1 \uc0\u55357 \u56520 
+\f0  Business Insights (Segment DNA)\
+1. **Segment 0 (Loyal & Active):** High-frequency customers with recent purchases. **Strategy:** Retention programs and loyalty rewards.\
+2. **Segment 1 (At Risk / Hibernating):** Customers with high recency (inactive) and lower spend. **Strategy:** Re-activation campaigns and personalized incentives.\
+\
+---\
+\
+## 
+\f1 \uc0\u55356 \u56825 \u55356 \u56823 
+\f0  T\'fcrk\'e7e\
+\
+Bu proje, bir e-ticaret i\uc0\u351 letmesinin m\'fc\u351 teri taban\u305 n\u305  davran\u305 \u351 sal veriler \'fczerinden segmentlere ay\u305 rarak pazarlama stratejilerini optimize etmeyi ama\'e7layan u\'e7tan uca bir veri bilimi \'e7al\u305 \u351 mas\u305 d\u305 r. Projede **RFM (Recency, Frequency, Monetary)** analizi ve **Hiyerar\u351 ik (Agglomerative) K\'fcmeleme** y\'f6ntemleri kullan\u305 lm\u305 \u351 t\u305 r.\
+\
+### 
+\f1 \uc0\u55357 \u56522 
+\f0  Analitik S\'fcre\'e7 ve Teknik Detaylar\
+* **Veri B\'fct\'fcnl\'fc\uc0\u287 \'fc (\u304 adeler):** \u304 ade i\u351 lemleri (InvoiceNo 'C' ile ba\u351 layanlar) analiz edilerek ger\'e7ek sat\u305 n alma etkile\u351 imleri ve g\'fcncel Recency de\u287 erleri hesaplanm\u305 \u351 t\u305 r.\
+* **Ayk\uc0\u305 r\u305  De\u287 er (Outlier) Y\'f6netimi:** Mesafe hesaplamalar\u305 n\u305  domine eden ve sonu\'e7lar\u305  sapt\u305 ran 8 adet y\'fcksek tutarl\u305  u\'e7 g\'f6zlem (\'d6rn: 14911.0, 17841.0, 14096.0) tespit edilerek modelin genellenebilirli\u287 ini art\u305 rmak ad\u305 na analiz d\u305 \u351 \u305  b\u305 rak\u305 lm\u305 \u351 t\u305 r.\
+* **\'d6l\'e7eklendirme:** K\'fcmeleme algoritmas\uc0\u305 n\u305 n (Ward Linkage) sa\u287 l\u305 kl\u305  \'e7al\u305 \u351 mas\u305  i\'e7in `StandardScaler` kullan\u305 larak t\'fcm \'f6zellikler normalize edilmi\u351 tir.\
+* **Model Optimizasyonu:** Silhouette Skoru analizi sonucunda, verinin do\uc0\u287 al yap\u305 s\u305 na en uygun olan **k=2** k\'fcme say\u305 s\u305  ile en keskin ayr\u305 m elde edilmi\u351 tir.\
+\
+### 
+\f1 \uc0\u55357 \u57056 \u65039 
+\f0  Kullan\uc0\u305 lan Teknolojiler\
+* **Python:** Pandas, NumPy\
+* **Scikit-Learn:** AgglomerativeClustering, StandardScaler, Silhouette Score\
+* **G\'f6rselle\uc0\u351 tirme:** Seaborn, Matplotlib\
+\
+### 
+\f1 \uc0\u55357 \u56520 
+\f0  \uc0\u304 \u351  \'c7\u305 kt\u305 lar\u305  (Segment DNA)\
+1. **Segment 0 (Sad\uc0\u305 k ve Aktif):** Yak\u305 n zamanda al\u305 \u351 veri\u351  yapm\u305 \u351 , frekans\u305  ve harcamas\u305  y\'fcksek kitle. **Strateji:** \'d6zel sadakat programlar\u305 .\
+2. **Segment 1 (Riskli / Uykuda):** Uzun s\'fcredir i\uc0\u351 lem yapmam\u305 \u351 , etkile\u351 imi d\'fc\u351 \'fck kitle. **Strateji:** Yeniden etkinle\u351 tirme (Re-activation) kampanyalar\u305 .\
+\
+---\
+\
+## 
+\f1 \uc0\u55357 \u56507 
+\f0  Usage / Kullan\uc0\u305 m\
+**Note:** Ensure you have the dataset (`Online Retail.xlsx`) in the same directory as the notebook.\
+\
+```bash\
+# Required libraries / Gerekli k\'fct\'fcphaneler\
+pip install pandas numpy scikit-learn seaborn matplotlib openpyxl}
